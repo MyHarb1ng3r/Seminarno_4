@@ -90,7 +90,7 @@ void zad2() {
     for(int i = 0; i < N; i++) {
         numbers[i] = (int*)malloc(M * sizeof(int));
         if(numbers[i] == NULL) {
-            for(int k = 0; k < N; k++) {
+            for(int k = 0; k < i; k++) {
             free(numbers[k]);
             }
 
